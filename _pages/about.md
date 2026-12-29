@@ -9,7 +9,7 @@ redirect_from:
 I'm a four-year Ph.D candidate at [School of CS](https://cs.fudan.edu.cn/), [Fudan University](https://www.fudan.edu.cn/main.htm). I am very fortunate to be advised by [Prof. Zhou](https://admis.fudan.edu.cn/sgzhou/main.htm) of ADMIS Lab from [School of Computer Science](https://cs.fudan.edu.cn/), Fudan University. Before that, I received my M.S. degree in Radio Physics at Xiamen University and my B.S. degree in Mathematics and Applied Mathematics at the School of Mathematical Sciences, Xiamen University.
 
 My research interests include computer vision, computer graphics, neural rendering, and image inpainting. Especially in the reconstruction of 3D faces and scenes using neural radiation fields and differentiable rendering methods based on physical information and graphical methods fused with artificial intelligence techniques. The other research is based on neural rendering techniques (NeRF, Instant-NGP, 3DGS) to restore 3D scenes from contaminated images.
-I am open to possible collaboration or discussion opportunities. If you are interested in my research, please contact me via [Email](mailto:huangxl21@m.fudan.edu.cn)/ [Github](https://github.com/Youria1) /. You can find my CV here: [Huangxl's Curriculum Vitae](../assets/cv_hxl.pdf).
+I am open to possible collaboration or discussion opportunities. If you are interested in my research, please contact me via [Email](mailto:huangxl21@m.fudan.edu.cn)/ [GitHub](https://github.com/hxl728). [Download my CV]({{ site.baseurl }}/assets/cv_hxl.pdf).
 
 
 Research interests
@@ -23,7 +23,7 @@ Research interests
 
 Selected Publications
 ------
-( * denotes equal contribution, see full publications in my [Google Scholar](https://scholar.google.com/citations?user=o39MFWsAAAAJ&hl=zh-CN) or [Publications](https://youria1.github.io/huangxl.github.io//publications/))
+( * denotes equal contribution, see full publications in my [Google Scholar](https://scholar.google.com/citations?user=o39MFWsAAAAJ&hl=zh-CN) or [Publications]({{ site.baseurl }}/publications/))
 
 1.Xianliang Huang, Jiajie Gou, Shuhang Chen, Zhizhou Zhong, Jihong Guan, Shuigeng Zhou. IDDR-NGP: Incorporating Detectors for Distractor Removal with Instant Neural Radiance Field. ACM Multimedia.(CCF-A, Oral)
 
