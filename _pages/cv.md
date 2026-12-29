@@ -13,7 +13,7 @@ Education
 ======
 * Ph.D in Electronic Information, Fudan University, 2025 (expected)
 * M.S. in Radio Physics, Xiamen University, 2021
-* B.S. in Mathematics and Applied Mathematics, Nanchang University, 2018
+* B.S. in Mathematics and Applied Mathematics, Xiamen University, 2018
 
 Work experience
 ======
